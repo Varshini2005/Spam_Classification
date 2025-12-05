@@ -15,5 +15,3 @@ This is a web app that detects whether a given email/message is **spam** or **sa
 - [scikit-learn](https://scikit-learn.org) — for the ML model  
 - NumPy / Pandas — for any data manipulation needs  
 
-## 📂 Repository Structure  
-
